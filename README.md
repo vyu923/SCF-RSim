@@ -38,6 +38,17 @@ Scenarios: physical `A1` / `A1_Hub` / `A1_Multi`, financial `C1`, compound `C1_P
 (each with strategy `S0` and `SCF_RSim`), plus two sweeps: `C1_scan` (M = 0.2–0.8) and
 `A1_Hub_scan` (D = 7–30 days).
 
+
+## Model revision (2026-12-26)
+
+The liquidity factor used in `SCFNode.dailyUpdate` is
+`min(1, effectiveLiquidity / initial liquidity)` (previously it divided by the current
+liquidity ratio, which cancels and neutralises any liquidity intervention). Under this
+formulation the threshold-triggered intervention is effective: in the `C1` and `C1_Plus`
+scenarios it reduces the resilience loss by 37% (34.23 → 21.52 and 34.28 → 21.58). The `C1`
+and `C1_Plus` SCF datasets were regenerated; the S0 baselines and the two parameter sweeps
+are unchanged.
+
 ## Reproducing a scenario
 
 1. Open `model/SCF_RSim_v2_final.alp` in AnyLogic 8.9.8 (AlpVersion 8.9.7).

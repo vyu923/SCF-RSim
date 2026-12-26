@@ -1,5 +1,14 @@
 # Data dictionary
 
+## Revision note (2026-12-26)
+
+The liquidity factor in `SCFNode.dailyUpdate` was corrected to
+`min(1, effectiveLiquidity / initial liquidity)` so that the threshold-triggered intervention can
+affect fulfilment (previously the intrinsic liquidity ratio cancelled out). `C1_SCFRSim_30runs.csv`
+and `C1_Plus_SCFRSim_30runs.csv` were regenerated with the corrected model: resilience loss
+21.5164 ± 0.8694 and 21.5765 ± 0.8715, recovery 88.79 days. All S0 datasets and both sweeps are
+unchanged, because their liquidity factor is identical under the two formulations.
+
 Seventeen CSV datasets, 30 replications each, produced by `model/SCF_RSim_v2_final.alp`.
 Total size ≈ 506 MB (stored on Zenodo, not in this repository).
 

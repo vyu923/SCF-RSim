@@ -47,13 +47,13 @@ second pass over the same file duplicates rows without warning.
 
 | Metric | Value |
 |--------|-------|
-| Resilience loss | 34.2262 ± 0.3993 |
-| Recovery time | 88.8 ± 0.0 days |
+| Resilience loss | 21.5164 ± 0.8694 |
+| Recovery time | 88.79 ± 0.01 days |
 
 Recovery coincides with the end of the shock window, so the recovery metric saturates at the shock length.
 
-The paired comparison against the S0 run gives a difference of exactly zero:
-the intervention never changes the outcome in this scenario.
+The paired comparison against the S0 run gives a difference of 12.71 (t = 77.7, p = 3.3e-35, Cohen's d = 14.2):
+the threshold-triggered intervention reduces the resilience loss by 37%.
 
 ## Validation
 

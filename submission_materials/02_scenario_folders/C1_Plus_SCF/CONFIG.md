@@ -47,13 +47,13 @@ second pass over the same file duplicates rows without warning.
 
 | Metric | Value |
 |--------|-------|
-| Resilience loss | 34.2844 ± 0.4052 |
-| Recovery time | 88.8 ± 0.0 days |
+| Resilience loss | 21.5765 ± 0.8715 |
+| Recovery time | 88.79 ± 0.01 days |
 
-Only 0.058 above pure contagion: once the systemic shock dominates, the physical failure adds almost nothing.
+Only 0.06 above the pure C1+SCF-RSim result: once the systemic shock dominates, the physical failure adds almost nothing.
 
-The paired comparison against the S0 run gives a difference of exactly zero:
-the intervention never changes the outcome in this scenario.
+The paired comparison against the S0 run gives a difference of 12.71 (t = 77.7):
+the threshold-triggered intervention reduces the resilience loss by 37%.
 
 ## Validation
 
