@@ -1,0 +1,63 @@
+# SCF-RSim: A Closed-Loop Simulation Framework for Supply Chain Finance Resilience Assessment
+
+This repository holds the simulation model, the scenario-by-scenario model code, the
+analysis scripts and the summary results behind the paper of the same title (submitted to
+*Simulation Modelling Practice and Theory*).
+
+It accompanies the archived datasets on Zenodo (DOI to be added once the deposit is published).
+
+## Repository layout
+
+| Path | Contents |
+|------|----------|
+| `model/` | `SCF_RSim_v2_final.alp` — AnyLogic 8.9.8 model (snapshot of 2026-11-29) |
+| `model_code/` | Every piece of Java in the model, plus the six scenario disruption actions and a scenario-neutral `OnStartup` template |
+| `scenarios/` | 12 self-contained scenario folders, each with 14 Java files + `CONFIG.md` |
+| `submission_materials/` | Packaged supplementary material (same content + `model_configuration.md`, `experiment_settings.csv`, `validation.md`) |
+| `scripts/` | Validation, metric computation, paired tests, rerouting analysis |
+| `results/` | Aggregated per-replication loss/recovery CSVs for three scenarios |
+| `figures/` | Rerouting evidence figures (PDF + PNG) |
+| `docs/` | `data_dictionary.md` (CSV columns, file naming, sizes) |
+
+`scenarios/` is the authoritative source for reproducing a specific scenario: the `.alp`
+stores only the one `testDisruption` body it was last configured with (the C1 multiplier
+scan). `CONFIG.md` in each scenario folder gives the exact settings and a three-step recipe.
+
+## Model in brief
+
+* 100-node Barabási–Albert network (m₀ = 5, m = 2), simulated for 100 days, 1-day steps.
+* A financial shock is a global multiplier *M* applied to every node
+  (`effectiveLiquidity = liquidityRatio * financialShockMultiplier`), reversible by restoring *M*.
+* A physical disruption halts a node for *D* days (`isDisrupted`, `disruptedDaysLeft`).
+* The rule-based intervention (SCF-RSim) raises a node's liquidity by +0.1 when its health
+  score falls below 0.6 (capped at 0.8) — a fixed rule, not a learned controller.
+* Metrics: resilience loss (integral of the deficit below the 95% baseline) and recovery time
+  (first day back at 95% of baseline).
+
+Scenarios: physical `A1` / `A1_Hub` / `A1_Multi`, financial `C1`, compound `C1_Plus`
+(each with strategy `S0` and `SCF_RSim`), plus two sweeps: `C1_scan` (M = 0.2–0.8) and
+`A1_Hub_scan` (D = 7–30 days).
+
+## Reproducing a scenario
+
+1. Open `model/SCF_RSim_v2_final.alp` in AnyLogic 8.9.8 (AlpVersion 8.9.7).
+2. In the chosen `scenarios/<NAME>/` folder, paste `Main/testDisruption.java` into
+   **Main → Event `testDisruption` → Action**, and follow the `On startup` and experiment
+   settings in `CONFIG.md`.
+3. Run 30 replications and validate the output with `python scripts/validate_<scenario>.py`.
+
+All validation scripts expect the data files in `./data/` (relative path) or accept a
+directory argument; see `scripts/README.md`.
+
+## Data availability
+
+The 17 datasets (≈506 MB) are deposited on Zenodo (DOI pending). File names and columns are
+described in `docs/data_dictionary.md`.
+
+## Citation
+
+If you use this repository, please cite the paper and the Zenodo deposit; see `CITATION.cff`.
+
+## Licence
+
+Code: MIT (`LICENSE`). Data: CC BY 4.0.

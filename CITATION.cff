@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper and the Zenodo deposit."
+title: "SCF-RSim: A Closed-Loop Simulation Framework for Supply Chain Finance Resilience Assessment"
+type: software
+authors:
+  - family-names: Hu
+    given-names: Weiyu
+year: 2026
+license: MIT
+repository-code: "https://github.com/vyu923/SCF-RSim"
+keywords:
+  - supply chain resilience
+  - supply chain finance
+  - agent-based simulation
+  - closed-loop simulation
+  - financial contagion

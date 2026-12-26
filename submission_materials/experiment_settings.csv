@@ -1,0 +1,13 @@
+﻿scenario_folder,currentScenario,currentStrategy,output_csv,runId_range,swept_parameter,swept_values
+A1_S0,A1,S0,A1_S0_30runs.csv,1-30,—,—
+A1_SCF,A1,SCF_RSim,A1_SCFRSim_30runs.csv,1-30,—,—
+A1_Hub_S0,A1_Hub,S0,A1_Hub_S0_30runs.csv,1-30,—,—
+A1_Hub_SCF,A1_Hub,SCF_RSim,A1_Hub_SCFRSim_30runs.csv,1-30,—,—
+A1_Multi_S0,A1_Multi,S0,A1_Multi_S0_30runs.csv,1-30,—,—
+A1_Multi_SCF,A1_Multi,SCF_RSim,A1_Multi_SCFRSim_30runs.csv,1-30,—,—
+C1_S0,C1,S0,C1_S0_30runs.csv,1-30,—,—
+C1_SCF,C1,SCF_RSim,C1_SCFRSim_30runs.csv,1-30,—,—
+C1_Plus_S0,C1_Plus,S0,C1_Plus_S0_30runs.csv,1-30,—,—
+C1_Plus_SCF,C1_Plus,SCF_RSim,C1_Plus_SCFRSim_30runs.csv,1-30,—,—
+C1_scan,C1,S0,"C1_S0_M{0.2,0.4,0.6,0.8}_30runs.csv",1-30,shockMultiplierValue,"0.2, 0.4, 0.6, 0.8"
+A1_Hub_scan,A1_Hub,S0,"A1_Hub_S0_D{7,14,30}_30runs.csv",1-30,durationValue,"7, 14, 30"
