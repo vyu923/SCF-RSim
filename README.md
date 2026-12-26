@@ -51,8 +51,9 @@ directory argument; see `scripts/README.md`.
 
 ## Data availability
 
-The 17 datasets (≈506 MB) are deposited on Zenodo (DOI pending). File names and columns are
-described in `docs/data_dictionary.md`.
+The 17 datasets (≈506 MB uncompressed, 66 MB zipped) are archived with this repository as
+`release/SCF-RSim_datasets_v1.0.zip` and mirrored on Zenodo (DOI to be added on release).
+File names and columns are described in `docs/data_dictionary.md`.
 
 ## Citation
 
