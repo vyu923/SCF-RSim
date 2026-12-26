@@ -40,7 +40,7 @@ if (productionCapacity > 0) {
 
 // ========== 5. 履行下游订单（修改版：订单履行率受有效流动性影响） ==========
 double toShip = Math.min(inventory, totalDemand);
-double liquidityFactor = getEffectiveLiquidity() / liquidityRatio;   // 冲击期间 = 0.6，正常 = 1.0
+double liquidityFactor = Math.min(1.0, getEffectiveLiquidity() / normalLiquidityRatio);   // = M * (liquidityRatio / initial); capped at 1
 double actualToShip = toShip * liquidityFactor;
 double shipRatio = (totalDemand > 0) ? actualToShip / totalDemand : 1.0;
 inventory -= actualToShip;
