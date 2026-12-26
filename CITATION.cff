@@ -10,8 +10,8 @@ license: MIT
 repository-code: "https://github.com/vyu923/SCF-RSim"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.XXXXXXX"   # replace with the Zenodo DOI after release
-    description: "Zenodo archive of code, model and datasets"
+    value: "10.5281/zenodo.25655671"
+    description: "Zenodo archive (concept DOI, all versions)"
 keywords:
   - supply chain resilience
   - supply chain finance

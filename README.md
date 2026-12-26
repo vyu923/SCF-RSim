@@ -4,7 +4,7 @@ This repository holds the simulation model, the scenario-by-scenario model code,
 analysis scripts and the summary results behind the paper of the same title (submitted to
 *Simulation Modelling Practice and Theory*).
 
-It accompanies the archived datasets on Zenodo (DOI to be added once the deposit is published).
+It accompanies the archived datasets on Zenodo (DOI: 10.5281/zenodo.25655671).
 
 ## Repository layout
 
@@ -63,7 +63,7 @@ directory argument; see `scripts/README.md`.
 ## Data availability
 
 The 17 datasets (≈506 MB uncompressed, 66 MB zipped) are archived with this repository as
-`release/SCF-RSim_datasets_v1.0.zip` and mirrored on Zenodo (DOI to be added on release).
+`release/SCF-RSim_datasets_v1.0.zip` and mirrored on Zenodo (DOI: 10.5281/zenodo.25655671).
 File names and columns are described in `docs/data_dictionary.md`.
 
 ## Citation
