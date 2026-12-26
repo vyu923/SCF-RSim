@@ -2,7 +2,7 @@
 
 This repository holds the simulation model, the scenario-by-scenario model code, the
 analysis scripts and the summary results behind the paper of the same title (submitted to
-*Simulation Modelling Practice and Theory*).
+*Journal of Simulation*).
 
 It accompanies the archived datasets on Zenodo (DOI: 10.5281/zenodo.25655671).
 
