@@ -1,5 +1,8 @@
 # SCF-RSim: A Closed-Loop Simulation Framework for Supply Chain Finance Resilience Assessment
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25655671.svg)](https://doi.org/10.5281/zenodo.25655671)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 This repository holds the simulation model, the scenario-by-scenario model code, the
 analysis scripts and the summary results behind the paper of the same title (submitted to
 *Journal of Simulation*).
@@ -68,7 +71,14 @@ File names and columns are described in `docs/data_dictionary.md`.
 
 ## Citation
 
-If you use this repository, please cite the paper and the Zenodo deposit; see `CITATION.cff`.
+If you use this repository, please cite the Zenodo archive and the paper:
+
+- **Zenodo archive (concept DOI, all versions):** https://doi.org/10.5281/zenodo.25655671
+  (v1.0 = 10.5281/zenodo.25655672, v1.1 = 10.5281/zenodo.25655816, v1.2 = 10.5281/zenodo.25655882)
+- **Paper:** Hu, W. (2026). *SCF-RSim: A Closed-Loop Simulation Framework for Supply Chain Finance
+  Resilience Assessment.* Journal of Simulation (under review; manuscript ID 263408484).
+
+Machine-readable citation metadata are in `CITATION.cff`.
 
 ## Licence
 
